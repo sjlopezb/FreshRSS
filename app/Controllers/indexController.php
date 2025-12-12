@@ -106,7 +106,7 @@ class FreshRSS_index_Controller extends FreshRSS_ActionController {
 		$title = FreshRSS_Context::$name;
 		$search = FreshRSS_Context::$search->__toString();
 		if ($search !== '') {
-			$title = '“' . htmlspecialchars($search, ENT_COMPAT, 'UTF-8') . '”';
+			$title = '“' . $search . '”';
 		}
 		if (FreshRSS_Context::$get_unread > 0) {
 			$title = '(' . FreshRSS_Context::$get_unread . ') ' . $title;
